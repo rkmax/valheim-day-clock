@@ -1,0 +1,9 @@
+{
+  "name": "DayClock",
+  "version_number": "0.1.0",
+  "website_url": "https://github.com/rkmax/valheim-day-clock",
+  "description": "A small day/night clock above the minimap, with how much real time is left until night or until morning. Know when to head home before the dark.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2351"
+  ]
+}
