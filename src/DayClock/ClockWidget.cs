@@ -103,9 +103,9 @@ internal static class ClockWidget
         _icon.sprite = time.IsNight ? Icons.Moon : Icons.Sun;
         _icon.color = accent;
 
-        var line = $"Day {time.Day}  <color=#{ColorUtility.ToHtmlStringRGB(accent)}>{time.Clock}</color>";
+        var line = $"{Text.T("Day", "Día")} {time.Day}  <color=#{ColorUtility.ToHtmlStringRGB(accent)}>{time.Clock}</color>";
         if (Plugin.ShowCountdown.Value)
-            line += $"  <color=#{DimHex}>· {(time.IsNight ? "morning" : "night")} in {DayTime.Duration(time.SecondsToChange)}</color>";
+            line += $"  <color=#{DimHex}>· {(time.IsNight ? Text.T("morning in", "amanecer en") : Text.T("night in", "noche en"))} {DayTime.Duration(time.SecondsToChange)}</color>";
         _text.text = line;
 
         // The icon left of the text, which ends at the map's right edge.
