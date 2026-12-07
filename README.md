@@ -1,11 +1,25 @@
 # DayClock
 
-A Valheim BepInEx mod. A day/night clock above the minimap, with the real time left until night (by day) or until morning (at night).
+A small day/night clock above the minimap, with how much real time is left until night (during the day) or until morning (at night). Know when to head home before the dark.
 
-Config: `BepInEx/config/rkmax.DayClock.cfg` (`Show`, `ShowCountdown`, `OffsetX`, `OffsetY`).
+## Settings
 
-Client only, nothing to install on the server.
+`BepInEx/config/rkmax.DayClock.cfg`:
+
+- `Show` (true): show the clock.
+- `ShowCountdown` (true): show the time left until night or morning.
+- `OffsetX`, `OffsetY` (0): move the clock if another mod covers it.
+
+## Install
+
+Only you need it, nothing on the server. Needs [BepInExPack Valheim](https://thunderstore.io/c/valheim/p/denikson/BepInExPack_Valheim/). Put `DayClock.dll` in `BepInEx/plugins`.
+
+## Build
+
+```sh
+dotnet build src/DayClock -c Release -p:Deploy=true   # close the game first
+```
 
 ## Credits
 
-Original mod. Written from scratch against Valheim's own code; not based on or inspired by another mod.
+Original mod: made from scratch, not based on or inspired by any other mod.
